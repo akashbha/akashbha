@@ -2,9 +2,9 @@
 <h1 align="center">Hi, I'm Akash Bhagoji 👋</h1>
 
 <p align="center">
-  Software Developer & AI Application Builder · MCA @ RV College of Engineering
+  Full-Stack Developer & AI Enthusiast · MCA @ RV College of Engineering
   <br/>
-  I build software end to end, from backend systems to intelligent AI applications.
+  Building full-stack applications, interactive web experiences, and intelligent AI-powered systems.
 </p>
 
 <p align="center">
