@@ -19,7 +19,7 @@
 
 ### 🚀 About me
 
-- 🎓 **MCA** at RV College of Engineering (CGPA: 8.74) · **BCA** at KLE Technological University (CGPA: 8.43)
+- 🎓 **MCA** at RV College of Engineering · **BCA** at KLE Technological University 
 - 🥉 **2nd Runner-Up, Fantom Code 24 Hour National Hackathon**
 - 💼 Former **Project Intern at CEVI, KLE Tech**, working on Procedural Content Generation
 - 💻 Freelance software developer building real-world client applications
@@ -38,6 +38,8 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=gsap&logoColor=black)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
