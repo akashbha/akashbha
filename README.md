@@ -24,9 +24,7 @@
 - 🥉 **2nd Runner-Up, Fantom Code 24 Hour National Hackathon**
 - 💼 Former **Project Intern at CEVI, KLE Tech**, working on Procedural Content Generation
 - 💻 Freelance software developer building real-world client applications
-- 🔬 Applied research in Computer Vision and Deep Learning
-- 🔭 Currently exploring backend engineering, LLMs, RAG, Agentic AI and cloud-native systems
-- 📜 ISO 27001 Foundations · McKinsey Forward
+- 🔭 Currently exploring backend engineering, LLMs, RAG, Agentic AI and cloud-native systems 
 - 🤝 Open to engineering opportunities, research and collaborations
 
 ---
