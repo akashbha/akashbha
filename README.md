@@ -21,8 +21,7 @@
 
 - 🎓 **MCA** at RV College of Engineering · **BCA** at KLE Technological University 
 - 🥉 **2nd Runner-Up, Fantom Code 24 Hour National Hackathon**
-- 💼 Former **Project Intern at CEVI, KLE Tech**, working on Procedural Content Generation
-- 💻 Freelance software developer building real-world client applications
+- 💻 Freelancer software developer building real-world client applications
 - 🔭 Currently exploring backend engineering, LLMs, RAG, Agentic AI and cloud-native systems 
 - 🤝 Open to engineering opportunities, research and collaborations
 
