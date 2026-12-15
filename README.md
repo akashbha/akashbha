@@ -83,14 +83,6 @@
 
 ---
 
-### 🔬 Research interests
-
-- **RoadVision AI** — Monocular pothole assessment and temporal inference.
-- **Underwater Mine Detection** — Comparative study of YOLO11 and Faster R-CNN.
-- **Agricultural Intelligence** — Satellite imagery, vegetation indices and rainfall integration.
-
----
-
 <p align="center">
   <i>Learn continuously. Build intentionally. Solve meaningful problems.</i>
 </p>
