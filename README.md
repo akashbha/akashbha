@@ -7,6 +7,33 @@
   Building full-stack applications, interactive web experiences, and intelligent AI-powered systems.
 </p>
 
+---
+
+<h3 align="center">Beyond the repositories.</h3>
+
+<p align="center">
+  Explore my projects, experience, and engineering journey.
+</p>
+
+<p align="center">
+  <a href="https://akash-bhagoji-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore My Portfolio" height="35"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Learn continuously. Build intentionally. Solve meaningful problems.</i>
+</p>
+
+
+
+
+
+
+
+
+
+
 <p align="center">
   <a href="https://akash-bhagoji-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://drive.google.com/file/d/164U48FLlD5Bc-iudli1kwbIhYf3TVz9t/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-4285F4?style=flat&logo=googledrive&logoColor=white" alt="Resume"/></a>
