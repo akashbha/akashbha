@@ -2,17 +2,9 @@
 <h1 align="center">Hi, I'm Akash Bhagoji 👋</h1>
 
 <p align="center">
-  Full-Stack Developer & AI Enthusiast · MCA @ RV College of Engineering
+  <b>Full-Stack Developer & AI Enthusiast · MCA @ RV College of Engineering</b>
   <br/>
   Building full-stack applications, interactive web experiences, and intelligent AI-powered systems.
-</p>
-
----
-
-<h3 align="center">Beyond the repositories.</h3>
-
-<p align="center">
-  Explore my projects, experience, and engineering journey.
 </p>
 
 <p align="center">
@@ -22,15 +14,15 @@
 </p>
 
 <p align="center">
-  <i>Learn continuously. Build intentionally. Solve meaningful problems.</i>
-</p>
-
-
-
-
-  <a href="https://drive.google.com/file/d/164U48FLlD5Bc-iudli1kwbIhYf3TVz9t/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-4285F4?style=flat&logo=googledrive&logoColor=white" alt="Resume"/></a>
-  <a href="https://www.linkedin.com/in/akash-bhagoji-3b18b6243/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:akashbhagoji90163@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://drive.google.com/file/d/164U48FLlD5Bc-iudli1kwbIhYf3TVz9t/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/Resume-4285F4?style=flat&logo=googledrive&logoColor=white" alt="Resume"/>
+  </a>
+  <a href="https://www.linkedin.com/in/akash-bhagoji-3b18b6243/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:akashbhagoji90163@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
   <img src="https://komarev.com/ghpvc/?username=akashbha&style=flat&color=blue" alt="Profile views"/>
 </p>
 
@@ -38,10 +30,10 @@
 
 ### 🚀 About me
 
-- 🎓 **MCA** at RV College of Engineering · **BCA** at KLE Technological University 
+- 🎓 **MCA** at RV College of Engineering · **BCA** at KLE Technological University
 - 🥉 **2nd Runner-Up, Fantom Code 24 Hour National Hackathon**
-- 💻 Freelancer software developer building real-world client applications
-- 🔭 Currently exploring backend engineering, LLMs, RAG, Agentic AI and cloud-native systems 
+- 💻 Freelance software developer building real-world client applications
+- 🔭 Currently exploring backend engineering, LLMs, RAG, Agentic AI and cloud-native systems
 - 🤝 Open to engineering opportunities, research and collaborations
 
 ---
